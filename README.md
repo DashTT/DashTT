@@ -30,7 +30,7 @@ I used Python and SQLite to compare satellite maps of 39 watersheds. Between 201
 | --- | --- |
 | [Employment and poverty in Ecuador](https://github.com/DashTT/ecuador-poverty-profiles) | Two groups had median household incomes per person just 21 cents apart. In one, 1.69% reported multiple jobs. In the other, everyone did. |
 | [Chagas and housing in Loja](https://github.com/DashTT/chagas-housing-analysis) | I tested whether housing survey answers could help prioritize visits. All three models exceeded the visit limit on new data after meeting it in validation. |
-| [Economic violence in survey data](https://github.com/DashTT/economic-violence-study) | Our baseline model classified every response as negative. It achieved 81.48% accuracy while missing all 439 positive survey responses. |
+| [Economic violence in relationships](https://github.com/DashTT/economic-violence-study) | How much can family circumstances tell us about a woman’s control over money? I audited two models in R. Even with family history and marital status, the second model missed 366 of 439 positive survey responses. |
 
 ## Tools I use
 
