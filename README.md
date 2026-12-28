@@ -1,16 +1,10 @@
 # Hi, I’m David Escobar
 
-I’m a **full-stack developer** from Quito, Ecuador. I work full time as an **AI Automation Engineer at Kruger** while studying **Data Science Engineering** at Pontificia Universidad Católica del Ecuador. I expect to graduate in 2027.
+I’m a **full-stack developer** from Quito, Ecuador. I work full time as an **AI Automation Engineer at Kruger**, where I build software for AI voice agents and maintain data pipelines. I’m also studying **Data Science Engineering** at Pontificia Universidad Católica del Ecuador (PUCE) and expect to graduate in 2027.
 
-I’m a mathlete, too. I placed **third in the Ecuadorian Mathematical Olympiad** in 2023 and again in 2024, the year I started working as a backend engineer at Relatividad IA.
+I love math and read about it whenever I get the chance. I had a good run as a university mathlete, placing **third in the Ecuadorian Mathematical Olympiad** in 2023 and again in 2024. In 2026, I took a break from competing to focus on growing as an engineer.
 
-## What I’ve been building
-
-In 2022, I wrote software to detect when a local FM station’s audio feed dropped. A few years later, I found myself working with audio again. At Kruger, I built a platform where each company can configure its own AI voice agents and set limits on simultaneous calls.
-
-For our messaging platform, I designed the data model and built the WhatsApp, Instagram and Facebook integrations. I also built CI/CD pipelines to deploy services with Docker and Kubernetes.
-
-On the data side, I maintain a pipeline that uses Python, PostgreSQL and dbt. For the accounting team, I replaced manual downloads of **250 to 500 tax documents a month** with a single overnight run.
+I still look for counterexamples when I code. The nice thing about software is that I get to keep them as tests.
 
 ## Selected work
 
