@@ -1,6 +1,6 @@
 # Hi, I’m David Escobar
 
-I’m a **full-stack developer** from Quito, Ecuador. I work full time as an **AI Automation Engineer at Kruger** while studying **Data Science Engineering** at Pontificia Universidad Católica del Ecuador (PUCE). I expect to graduate in 2027.
+I’m from Quito, Ecuador, and I build **full-stack applications**. I work full time as an **AI Automation Engineer at Kruger** while studying **Data Science Engineering** at Pontificia Universidad Católica del Ecuador (PUCE). I expect to graduate in 2027.
 
 I love math and read about it whenever I get the chance. I had a good run as a university mathlete, placing **third in the Ecuadorian Mathematical Olympiad** in 2023 and again in 2024. In 2026, I took a break from competing to focus on growing as an engineer.
 
