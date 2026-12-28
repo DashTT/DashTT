@@ -8,7 +8,7 @@ At work, I’ve designed data models for messaging integrations, automated the r
 
 ### [NYC taxi data quality pipeline](https://github.com/DashTT/nyc-taxi-quality)
 
-Where do the missing trips go? A DuckDB transaction reconciles **3,066,766** January 2023 records with a trip fact table and a quarantine table. Each of the 68,145 excluded rows retains a reason and a reference to the source. A seven-trip demo makes the SQL rules easy to inspect offline.
+Where do the missing trips go? A DuckDB transaction reconciles **3,066,766** January 2023 records with a trip fact table and a quarantine table. Each of the 68,145 excluded rows retains a reason and a reference to the source. For example, row 23,781 failed three checks but counted as one rejected trip.
 
 [Quality rules](https://github.com/DashTT/nyc-taxi-quality/blob/main/sql/quality.sql) · [Relational model](https://github.com/DashTT/nyc-taxi-quality/blob/main/sql/schema.sql) · [Automated checks](https://github.com/DashTT/nyc-taxi-quality/actions)
 
