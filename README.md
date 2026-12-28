@@ -1,10 +1,16 @@
-# David Escobar
+# Hi, I’m David Escobar
 
-I’m a full-stack developer and Data Science Engineering student in Quito, Ecuador. I expect to graduate in 2027.
+I’m a **full-stack developer** from Quito, Ecuador. I work full time as an **AI Automation Engineer at Kruger** while studying **Data Science Engineering** at Pontificia Universidad Católica del Ecuador. I expect to graduate in 2027.
 
-I build backend services and work on the pipelines behind business dashboards. On one dashboard, I found that a metric labeled *hours worked* was reporting theoretical capacity. I used Python and PostgreSQL to compare it with four months of validated project hours.
+I’m a mathlete, too. I placed **third in the Ecuadorian Mathematical Olympiad** in 2023 and again in 2024, the year I started working as a backend engineer at Relatividad IA.
 
-What I enjoy most about data engineering is tracing a number on a screen back to the records and decisions behind it.
+## What I’ve been building
+
+In 2022, I wrote software to detect when a local FM station’s audio feed dropped. A few years later, I found myself working with audio again. At Kruger, I built a platform where each company can configure its own AI voice agents and set limits on simultaneous calls.
+
+For our messaging platform, I designed the data model and built the WhatsApp, Instagram and Facebook integrations. I also built CI/CD pipelines to deploy services with Docker and Kubernetes.
+
+On the data side, I maintain a pipeline that uses Python, PostgreSQL and dbt. For the accounting team, I replaced manual downloads of **250 to 500 tax documents a month** with a single overnight run.
 
 ## Selected work
 
@@ -29,8 +35,7 @@ I used Python and SQLite to compare satellite maps of 39 watersheds. Between 201
 | Project | What I found |
 | --- | --- |
 | [Employment and poverty in Ecuador](https://github.com/DashTT/ecuador-poverty-profiles) | Two groups had median household incomes per person just 21 cents apart. In one, 1.69% reported multiple jobs. In the other, everyone did. |
-| [Chagas and housing in Loja](https://github.com/DashTT/chagas-housing-analysis) | I tested whether housing survey answers could help prioritize visits. All three models exceeded the visit limit on new data after meeting it in validation. |
-| [Economic violence in relationships](https://github.com/DashTT/economic-violence-study) | How much can family circumstances tell us about a woman’s control over money? I audited two models in R. Even with family history and marital status, the second model missed 366 of 439 positive survey responses. |
+| [Chagas and housing in Loja](https://github.com/DashTT/chagas-housing-analysis) | I asked how well housing data could help prioritize visits if a team could reach 40% of homes. All three models met that limit on the validation set and exceeded it on the test set. |
 
 ## Tools I use
 
@@ -41,8 +46,10 @@ I used Python and SQLite to compare satellite maps of 39 watersheds. Between 201
 | Backend development | TypeScript, FastAPI, NestJS, Node.js |
 | Delivery | Git, CI/CD, Docker, Kubernetes |
 
-## Outside work
+## Games, on and off the clock
 
-I placed third in Ecuador’s Mathematical Olympiad in 2023 and 2024. In my free time, I read, play League of Legends and try to make it a little further in Enter the Gungeon.
+At Infinia IA, I built a quiz game in Phaser.js and integrated OpenAI to generate questions during play. The game ran on an educational platform with about 2,000 users.
+
+Off the clock, I read, play League of Legends and keep going back to Enter the Gungeon for one more run.
 
 [LinkedIn](https://www.linkedin.com/in/david-escobar-3297a1307/) · [AWS certification](https://www.credly.com/users/david-escobar.29174b87)
