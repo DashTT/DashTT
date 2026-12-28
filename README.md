@@ -18,10 +18,6 @@ Six QGIS layers tell two overlapping stories about the same province. Python and
 
 [![Carchi land cover in 2017 and 2025](https://raw.githubusercontent.com/DashTT/carchi-land-cover/main/dashboard.png)](https://github.com/DashTT/carchi-land-cover)
 
-### [Appliance energy forecasting](https://github.com/DashTT/energy-forecasting)
-
-Which model would you choose if missing an energy spike costs more than an ordinary error? In a test of 2,920 forecasts, the training median had the lowest overall mean absolute error. The GRU performed best on the 235 peak readings.
-
 ## More research
 
 | Project | Question |
