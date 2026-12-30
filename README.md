@@ -14,7 +14,7 @@ While auditing the load, I found that some trips failed multiple checks. Countin
 
 [Run the pipeline](https://github.com/DashTT/nyc-taxi-quality#reproduce-january-2023) · [SQL audit](https://github.com/DashTT/nyc-taxi-quality/blob/main/sql/analysis.sql) · [Database schema](https://github.com/DashTT/nyc-taxi-quality/blob/main/sql/schema.sql)
 
-*This grew out of a team study. Nathaly Villenas wrote the [original notebooks](https://github.com/NathalyVillenasC/nyc-yellow-taxi-crisp-dm). The monthly loader and SQL audit are my work.*
+*This grew out of a team study. Nathaly Villenas wrote the original notebooks. The monthly loader and SQL audit are my work.*
 
 ### [Land cover in Carchi, Ecuador](https://github.com/DashTT/carchi-land-cover)
 
@@ -42,6 +42,6 @@ I used Python and SQLite to compare satellite maps of 39 watersheds. Between 201
 
 At Infinia IA, I built a quiz game in Phaser.js and integrated OpenAI to generate questions during play. The game ran on an educational platform with about 2,000 users.
 
-Off the clock, I read, play League of Legends and keep going back to Enter the Gungeon for one more run.
+I’ve played video games for as long as I can remember. These days, it’s usually Brawlhalla or League of Legends.
 
 [LinkedIn](https://www.linkedin.com/in/david-escobar-3297a1307/) · [AWS certification](https://www.credly.com/users/david-escobar.29174b87)
