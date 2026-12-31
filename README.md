@@ -38,5 +38,4 @@ I used Python and SQLite to compare satellite maps of 39 watersheds. Between 201
 | Backend development | TypeScript, FastAPI, NestJS, Node.js |
 | Delivery | Git, CI/CD, Docker, Kubernetes |
 
-
-[LinkedIn](https://www.linkedin.com/in/david-escobar-3297a1307/) · [AWS certification](https://www.credly.com/users/david-escobar.29174b87)
+[Portfolio](https://david-escobar.dev/) · [LinkedIn](https://www.linkedin.com/in/david-escobar-3297a1307/) · [AWS certification](https://www.credly.com/users/david-escobar.29174b87)
