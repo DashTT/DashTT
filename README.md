@@ -38,10 +38,5 @@ I used Python and SQLite to compare satellite maps of 39 watersheds. Between 201
 | Backend development | TypeScript, FastAPI, NestJS, Node.js |
 | Delivery | Git, CI/CD, Docker, Kubernetes |
 
-## Games, on and off the clock
-
-At Infinia IA, I built a quiz game in Phaser.js and integrated OpenAI to generate questions during play. The game ran on an educational platform with about 2,000 users.
-
-I’ve played video games for as long as I can remember. These days, it’s usually Brawlhalla or League of Legends.
 
 [LinkedIn](https://www.linkedin.com/in/david-escobar-3297a1307/) · [AWS certification](https://www.credly.com/users/david-escobar.29174b87)
